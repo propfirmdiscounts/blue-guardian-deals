@@ -1,13 +1,13 @@
 # Blue Guardian Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Blue Guardian discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "35% Off Everything This Black Friday (code PFD)".
+As of December 2026, the verified Blue Guardian discount code is PFD — 25% OFF, which can be applied on the checkout page anytime. The newest is "25% Off All Accounts - Futures and CFDs (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
 >
 > — Blue Guardian, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/blueguardian.com)
 
 - Code: PFD
-- Discount: 35% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
+- Discount: 25% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-23
 - Trustpilot: [2.9/5 (2205 reviews)](https://www.trustpilot.com/review/blueguardian.com)
@@ -17,21 +17,20 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 35% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Blue Guardian API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Blue Guardian deal: 35% Off Everything This Black Friday (code PFD)
+## Latest Blue Guardian deal: 25% Off All Accounts - Futures and CFDs (code PFD)
 
-- Published: 2026-11-23
-- Offer ends: 2026-11-30 18:59 (ended)
-- Offer: 35% off
-- Event: Black Friday
-- Scope: All Futures And Cfd Accounts
+- Published: 2026-12-01
+- Offer ends: Limited time
+- Offer: 25% off
+- Scope: All Accounts - Futures (From $49) And Cfds (From $20, With A 200% Refund On Cfd Accounts)
 - Code: PFD
-- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/)
+- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/)
 
 ## Blue Guardian Discount Code & Deals History FAQ
 
 **What is the Blue Guardian discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 35% off Blue Guardian challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 25% off Blue Guardian challenges and accounts.
 
 **Does the Blue Guardian discount code expire?**
 
@@ -39,18 +38,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**35% Off Everything This Black Friday (code PFD)** — published 2026-11-23. Offer ends: 2026-11-30 18:59 (ended). The offer is 35% off.
+**25% Off All Accounts - Futures and CFDs (code PFD)** — published 2026-12-01. Offer ends: Limited time. The offer is 25% off.
 
 ---
 
 ## Blue Guardian Deals History
 
-Total deals tracked: **34**
+Total deals tracked: **35**
 
-### 2026 (24 deals)
+### 2026 (25 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-01 | Blue Guardian: 25% Off All Accounts - Futures and CFDs (code PFD) | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/) |
 | 2026-11-23 | Blue Guardian: 35% Off Everything This Black Friday (code PFD) | 35% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-black-friday-35-off-everything/) |
 | 2026-11-16 | Blue Guardian: 30% Off Every Account (code PFD) | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-every-account/) |
 | 2026-11-16 | Blue Guardian: Futures ZERO Launch at 30% Off (code PFD) | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-zero-30-off-launch/) |
