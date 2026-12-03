@@ -9,7 +9,7 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 25% OFF
 - Code: PFD
 - Discount: 25% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-23
+- Last deal published: 2026-12-01
 - Trustpilot: [2.9/5 (2205 reviews)](https://www.trustpilot.com/review/blueguardian.com)
 - GitHub repository: [Blue Guardian Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/blue-guardian-deals)
 - Activate: [Activate Blue Guardian Discount Code](https://propfirmdiscount.com/go/blueguardian)
