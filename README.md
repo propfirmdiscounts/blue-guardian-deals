@@ -1,6 +1,6 @@
 # Blue Guardian Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "40% Off Every Futures Account, All Plans (code PFD)".
+As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "Blue Guardian 40% Off All Accounts (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF
 - Code: PFD
 - Discount: 40% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-08
+- Last deal published: 2026-12-09
 - Trustpilot: [2.9/5 (2231 reviews)](https://www.trustpilot.com/review/blueguardian.com)
 - GitHub repository: [Blue Guardian Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/blue-guardian-deals)
 - Activate: [Activate Blue Guardian Discount Code](https://propfirmdiscount.com/go/blueguardian)
@@ -17,14 +17,13 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Blue Guardian API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Blue Guardian deal: 40% Off Every Futures Account, All Plans (code PFD)
+## Latest Blue Guardian deal: Blue Guardian 40% Off All Accounts (code PFD)
 
-- Published: 2026-12-08
+- Published: 2026-12-09
 - Offer ends: Limited time
 - Offer: 40% off
-- Scope: Futures Accounts, Elite, Reserve, Zero, Direct, Labs 001, 25K, 50K, 100K, 150K
 - Code: PFD
-- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/)
+- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/)
 
 ## Blue Guardian Discount Code & Deals History FAQ
 
@@ -38,18 +37,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**40% Off Every Futures Account, All Plans (code PFD)** — published 2026-12-08. Offer ends: Limited time. The offer is 40% off.
+**Blue Guardian 40% Off All Accounts (code PFD)** — published 2026-12-09. Offer ends: Limited time. The offer is 40% off.
 
 ---
 
 ## Blue Guardian Deals History
 
-Total deals tracked: **37**
+Total deals tracked: **38**
 
-### 2026 (27 deals)
+### 2026 (28 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-09 | Blue Guardian: Blue Guardian 40% Off All Accounts (code PFD) | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/) |
 | 2026-12-08 | Blue Guardian: 40% Off Every Futures Account, All Plans (code PFD) | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/) |
 | 2026-12-03 | Blue Guardian: 30% Off All Accounts This December (code PFD) | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/) |
 | 2026-12-01 | Blue Guardian: 25% Off All Accounts - Futures and CFDs (code PFD) | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-all-accounts/) |
