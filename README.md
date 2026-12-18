@@ -20,7 +20,7 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 45% OFF
 ## Latest Blue Guardian deal: 45% Off Zero 5-Pack Bundle (code PFD)
 
 - Published: 2026-12-17
-- Offer ends: 2026-12-17
+- Offer ends: 2026-12-17 (ended)
 - Offer: 45% off
 - Event: Christmas
 - Scope: Zero Eod, $50K Accounts, 5-Account Bundle, Christmas Day 4
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**45% Off Zero 5-Pack Bundle (code PFD)** — published 2026-12-17. Offer ends: 2026-12-17. The offer is 45% off.
+**45% Off Zero 5-Pack Bundle (code PFD)** — published 2026-12-17. Offer ends: 2026-12-17 (ended). The offer is 45% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **39**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-17 | Blue Guardian: 45% Off Zero 5-Pack Bundle (code PFD) | 45% off | 2026-12-17 | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/) |
+| 2026-12-17 | Blue Guardian: 45% Off Zero 5-Pack Bundle (code PFD) | 45% off | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/) |
 | 2026-12-09 | Blue Guardian: Blue Guardian 40% Off All Accounts (code PFD) | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/) |
 | 2026-12-08 | Blue Guardian: 40% Off Every Futures Account, All Plans (code PFD) | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-futures-40-off-every-account/) |
 | 2026-12-03 | Blue Guardian: 30% Off All Accounts This December (code PFD) | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-30-off-all-accounts-december/) |
