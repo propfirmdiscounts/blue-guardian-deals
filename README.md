@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Blue Guardian discount code is PFD — 45% OFF, which can be applied on the checkout page anytime. The newest is "45% Off Zero 5-Pack Bundle (code PFD)".
 
-> At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
+> Blue Guardian runs Forex/CFD and futures accounts under one brand, and this profile keeps both in view: company information, contact details, trader reviews and official regular fees by market, account type and size. Instant, one-step and two-step Standard and Nano evaluations sit alongside futures Elite, Reserve, Zero, Direct and Labs routes, each with profit target, drawdown, consistency and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Blue Guardian deals page.
 >
 > — Blue Guardian, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/blueguardian.com)
 
