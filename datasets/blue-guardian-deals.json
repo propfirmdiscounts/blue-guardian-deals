@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13930,
+    "title": "Direct 50K Christmas 45% Off (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "45%",
+    "scope": [
+      "Direct 50K Futures Account"
+    ],
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-19",
+    "event": "Christmas",
+    "last_verified": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/",
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "standing_code": "PFD",
+    "standing_discount": "45%",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13889,
     "title": "45% Off Zero 5-Pack Bundle (code PFD)",
     "offer_type": "coupon",
