@@ -20,7 +20,7 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF
 ## Latest Blue Guardian deal: Elite 100K 50% Off Christmas Flash (code PFD)
 
 - Published: 2026-12-20
-- Offer ends: 2026-12-20
+- Offer ends: 2026-12-20 (ended)
 - Offer: 50% off
 - Event: Christmas
 - Scope: Elite 100K, Christmas Day 7, Flash Drop, Giveaway
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**Elite 100K 50% Off Christmas Flash (code PFD)** — published 2026-12-20. Offer ends: 2026-12-20. The offer is 50% off.
+**Elite 100K 50% Off Christmas Flash (code PFD)** — published 2026-12-20. Offer ends: 2026-12-20 (ended). The offer is 50% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **41**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-20 | Blue Guardian: Elite 100K 50% Off Christmas Flash (code PFD) | 50% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/) |
+| 2026-12-20 | Blue Guardian: Elite 100K 50% Off Christmas Flash (code PFD) | 50% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/) |
 | 2026-12-19 | Blue Guardian: Direct 50K Christmas 45% Off (code PFD) | 45% off | 2026-12-19 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-direct-50k-45-off-christmas-day-6/) |
 | 2026-12-17 | Blue Guardian: 45% Off Zero 5-Pack Bundle (code PFD) | 45% off | 2026-12-17 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/) |
 | 2026-12-09 | Blue Guardian: Blue Guardian 40% Off All Accounts (code PFD) | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-40-off-all-accounts-december/) |
