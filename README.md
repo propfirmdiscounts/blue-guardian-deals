@@ -2,15 +2,15 @@
 
 As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Elite 100K 50% Off Christmas Flash (code PFD)".
 
-> Blue Guardian runs Forex/CFD and futures accounts under one brand, and this profile keeps both in view: company information, contact details, trader reviews and official regular fees by market, account type and size. Instant, one-step and two-step Standard and Nano evaluations sit alongside futures Elite, Reserve, Zero, Direct and Labs routes, each with profit target, drawdown, consistency and payout rules beside the entry fee. Current deals and discount codes are listed on the separate Blue Guardian deals page.
+> At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
 >
 > — Blue Guardian, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/blueguardian.com)
 
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-20
-- Trustpilot: [2.7/5 (2176 reviews)](https://www.trustpilot.com/review/blueguardian.com)
+- Last deal published: 2026-12-21
+- Trustpilot: [2.7/5 (2177 reviews)](https://www.trustpilot.com/review/blueguardian.com)
 - GitHub repository: [Blue Guardian Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/blue-guardian-deals)
 - Activate: [Activate Blue Guardian Discount Code](https://propfirmdiscount.com/go/blueguardian)
 - Firm page: [Blue Guardian Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/blue-guardian/)
