@@ -30,7 +30,7 @@
       "Account Resets, 12 Days Of Christmas Day 8, Futures Reserve Giveaway, Cfd Instant Giveaway"
     ],
     "date_published": "2026-12-21",
-    "date_exp": "2026-12-21",
+    "date_exp": "2026-12-21 (ended)",
     "event": "Christmas",
     "last_verified": "2026-12-21",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-8-christmas-resets-50-off/",
@@ -100,6 +100,28 @@
     "event": "Christmas",
     "last_verified": "2026-12-17",
     "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-45-off-zero-5-pack-christmas-day-4/",
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "standing_code": "PFD",
+    "standing_discount": "40%",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
+    "deal_id": 14007,
+    "title": "$69 Gauntlet Labs 002 $50K Futures (code PFD)",
+    "offer_type": "deal",
+    "discount_value": "Only $69",
+    "scope": [
+      "Gauntlet Labs 002, $50K Futures Account, 60 Days Per Round, Maximum 5 Per Trader"
+    ],
+    "date_published": "2026-12-15",
+    "date_exp": "Limited time",
+    "event": "Flash Sale",
+    "last_verified": "2026-12-15",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-gauntlet-labs-002-69-50k-futures/",
     "prop_firm": "Blue Guardian",
     "prop_firm_slug": "blue-guardian",
     "standing_code": "PFD",
