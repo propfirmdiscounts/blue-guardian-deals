@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14009,
+    "title": "300K Reserve Christmas Day 9 (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "300K Reserve",
+    "scope": [
+      "300K Reserve Account, 24-Hour Window"
+    ],
+    "date_published": "2026-12-22",
+    "date_exp": "2026-12-23",
+    "event": "Christmas",
+    "last_verified": "2026-12-22",
+    "post_url": "https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/",
+    "prop_firm": "Blue Guardian",
+    "prop_firm_slug": "blue-guardian",
+    "standing_code": "PFD",
+    "standing_discount": "40%",
+    "activation_link": "https://propfirmdiscount.com/go/blueguardian",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13981,
     "title": "Christmas All Accounts 40% Off (code PFD)",
     "offer_type": "coupon",

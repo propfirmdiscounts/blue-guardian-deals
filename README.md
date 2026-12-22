@@ -1,6 +1,6 @@
 # Blue Guardian Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "Christmas All Accounts 40% Off (code PFD)".
+As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "300K Reserve Christmas Day 9 (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
 >
@@ -17,15 +17,15 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 40% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Blue Guardian API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Blue Guardian deal: Christmas All Accounts 40% Off (code PFD)
+## Latest Blue Guardian deal: 300K Reserve Christmas Day 9 (code PFD)
 
-- Published: 2026-12-21
-- Offer ends: Limited time
-- Offer: 40% off
+- Published: 2026-12-22
+- Offer ends: 2026-12-23
+- Offer: 300K Reserve
 - Event: Christmas
-- Scope: All Accounts, Christmas, Bundle, Reserve 5 X $50K
+- Scope: 300K Reserve Account, 24-Hour Window
 - Code: PFD
-- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-40-off-all-accounts-bundle/)
+- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/)
 
 ## Blue Guardian Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**Christmas All Accounts 40% Off (code PFD)** — published 2026-12-21. Offer ends: Limited time. The offer is 40% off.
+**300K Reserve Christmas Day 9 (code PFD)** — published 2026-12-22. Offer ends: 2026-12-23. The offer is 300K Reserve.
 
 ---
 
 ## Blue Guardian Deals History
 
-Total deals tracked: **44**
+Total deals tracked: **45**
 
-### 2026 (34 deals)
+### 2026 (35 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | Blue Guardian: 300K Reserve Christmas Day 9 (code PFD) | 300K Reserve | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/) |
 | 2026-12-21 | Blue Guardian: Christmas All Accounts 40% Off (code PFD) | 40% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-40-off-all-accounts-bundle/) |
 | 2026-12-21 | Blue Guardian: Day 8 Christmas Resets 50% Off (code PFD) | 50% off | 2026-12-21 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-8-christmas-resets-50-off/) |
 | 2026-12-20 | Blue Guardian: Elite 100K 50% Off Christmas Flash (code PFD) | 50% off | 2026-12-20 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-elite-100k-50-off-christmas-day-7/) |
