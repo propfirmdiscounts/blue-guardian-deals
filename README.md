@@ -1,6 +1,6 @@
 # Blue Guardian Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Day 11 Elite 25K, 50% Off (code PFD)".
+As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Day 12 Finale, 50% Off Bundle (code PFD)".
 
 > At Blue Guardian, we back talented traders with the capital, technology, and support they need to perform at their best.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Blue Guardian deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-24
+- Last deal published: 2026-12-25
 - Trustpilot: [2.7/5 (2183 reviews)](https://www.trustpilot.com/review/blueguardian.com)
 - GitHub repository: [Blue Guardian Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/blue-guardian-deals)
 - Activate: [Activate Blue Guardian Discount Code](https://propfirmdiscount.com/go/blueguardian)
@@ -17,15 +17,15 @@ As of December 2026, the verified Blue Guardian discount code is PFD — 50% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Blue Guardian API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Blue Guardian deal: Day 11 Elite 25K, 50% Off (code PFD)
+## Latest Blue Guardian deal: Day 12 Finale, 50% Off Bundle (code PFD)
 
-- Published: 2026-12-24
-- Offer ends: 2026-12-24 (ended)
+- Published: 2026-12-25
+- Offer ends: 2026-12-25
 - Offer: 50% off
 - Event: Christmas
-- Scope: Elite 25K Account Day 11; Giveaway 5 X $25K Futures Zero And 5 X $10K Cfd 2 Step
+- Scope: Elite 50K 5 For $463.34, Reserve 50K 5 For $413.34, Plus Day 12 Giveaway
 - Code: PFD
-- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/)
+- Deal page: [Blue Guardian Deal Page](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/)
 
 ## Blue Guardian Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Blue Guardian deal?**
 
-**Day 11 Elite 25K, 50% Off (code PFD)** — published 2026-12-24. Offer ends: 2026-12-24 (ended). The offer is 50% off.
+**Day 12 Finale, 50% Off Bundle (code PFD)** — published 2026-12-25. Offer ends: 2026-12-25. The offer is 50% off.
 
 ---
 
 ## Blue Guardian Deals History
 
-Total deals tracked: **47**
+Total deals tracked: **48**
 
-### 2026 (37 deals)
+### 2026 (38 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-25 | Blue Guardian: Day 12 Finale, 50% Off Bundle (code PFD) | 50% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-12-grand-finale-50-off/) |
 | 2026-12-24 | Blue Guardian: Day 11 Elite 25K, 50% Off (code PFD) | 50% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-day-11-elite-25k-50-off/) |
 | 2026-12-23 | Blue Guardian: Bundle + 2 Elite 50K Free (code PFD) | 2 Elite 50K Free | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-christmas-bundle-2-elite-50k-free/) |
 | 2026-12-22 | Blue Guardian: 300K Reserve Christmas Day 9 (code PFD) | 300K Reserve | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-300k-reserve-christmas-day-9/) |
